@@ -1,0 +1,6 @@
+{
+  "name": "NOVIER WATCHES",
+  "description": "High-end luxury eCommerce store featuring Geneva-designed luxury timepieces, interactive 3D-feel customization galleries, WhatsApp automated checkouts, and an admin inventory management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
